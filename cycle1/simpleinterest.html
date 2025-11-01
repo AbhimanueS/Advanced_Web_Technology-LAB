@@ -1,0 +1,43 @@
+<!--
+    Write a program to calculate the simple interest based on principal, rate of interest, and time entered by the user.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interest Calculator</title>
+</head>
+<body>
+
+    <h2>Simple Interest Calculator</h2>
+
+    <label for="principal">Principal Amount:</label>
+    <input type="text" id="principal"><br><br>
+
+    <label for="rate">Rate of Interest (% per annum):</label>
+    <input type="text" id="rate"><br><br>
+
+    <label for="time">Time (in years):</label>
+    <input type="text" id="time"><br><br>
+
+    <button onclick="calculateInterest()">OK</button>
+
+     <script>
+        function calculateInterest() {
+            // Get values from textboxes
+            var principal = Number(document.getElementById("principal").value);
+            var rate = Number(document.getElementById("rate").value);
+            var time = Number(document.getElementById("time").value);
+
+            // Calculate simple interest
+            var interest = (principal * rate * time) / 100;
+
+            // Show result in an alert box
+            alert("The Simple Interest is: " + interest);
+        }
+    </script>
+
+</body>
+</html>

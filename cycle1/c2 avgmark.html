@@ -1,0 +1,31 @@
+<!--
+  Create an object student with properties name, rollNo, and marks of two subjects,
+and a method display() to calculate the average of the two marks.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        alert("THIS PROGRAM HELPS TO FIND AVERAGE MARKS");
+        let student = {
+             name : prompt("Enter the name of the student: "),
+            rollno : prompt("Enter the roll number: "),
+            mark1 : Number(prompt("Enter mark 1: ")),
+            mark2 : Number(prompt("Enter mark 2: "))
+
+        };
+        
+   
+        let avg = (student.mark1 + student.mark2) / 2;
+        document.write("The average marks is "+avg);
+
+    </script>
+    
+</body>
+</html>

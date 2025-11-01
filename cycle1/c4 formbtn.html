@@ -1,0 +1,32 @@
+<!--
+    Write a program that takes input from a text field and displays it below when a button is clicked.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Entered Text</title>
+</head>
+<body>
+
+    <h2>Enter Some Text</h2>
+
+    <input type="text" id="textInput" placeholder="Type something here...">
+    <button onclick="displayText()">Submit</button>
+
+    
+    <p id="output"></p>
+
+    <script>
+        function displayText() {
+            
+            var input = document.getElementById("textInput").value;
+
+            
+            document.getElementById("output").innerText = "You entered: " + input;
+        }
+    </script>
+
+</body>
+</html>
